@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Amenities from "./components/Amenities";
+import HotelPolicies from "./components/HotelPolicies";
 import RoomList from "./components/RoomList";
 import Ubication from "./components/Ubication";
 import Gallery from "./components/Gallery";
@@ -12,8 +13,9 @@ function App() {
     <div className="min-h-screen bg-colonial-crema font-sans">
       <Navbar />
       <Hero />
-      <Amenities />
       <RoomList />
+      <Amenities />
+      <HotelPolicies />
       <Ubication />
       <Gallery />
       <CallToAction />
@@ -23,3 +25,4 @@ function App() {
 }
 
 export default App
+
